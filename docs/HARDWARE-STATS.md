@@ -2,7 +2,7 @@
 
 The hardware of the PCs whose players turned **Hardware sharing** on in Julia's Launcher: averages only
 (groups of fewer than 3 PCs are folded into "other"). Updated every 6 hours by
-[hardware-stats.yml](https://github.com/felicienradio/cold-project-vi/blob/main/.github/workflows/hardware-stats.yml); last update 2026-11-30T20:33:09.500Z.
+[hardware-stats.yml](https://github.com/felicienradio/cold-project-vi/blob/main/.github/workflows/hardware-stats.yml); last update 2026-11-30T20:35:01.575Z.
 
 **671 PCs** (671 seen in the last 30 days).
 
@@ -42,7 +42,7 @@ FPS medians with and without Resizable BAR for the game apart: the PCs without i
 | RTX 4060 | 37 | 8 | 10.6 | 14 |  |  | 10.6 | 4.6 | 57 |
 | RTX 5060 | 29 | 8 | 11.2 | 14 | 10 | 4 | 11.2 | 5.4 | 79 |
 | AMD Radeon RX 9070 XT | 26 | 16 | 19.8 | 10 |  |  | 17.8 | 8.9 | 81 |
-| RTX 5070 | 25 | 12 | 13.5 | 10 | 13.2 | 3 | 13 | 5.4 | 72 |
+| RTX 5070 | 25 | 12 | 14.2 | 11 | 13.2 | 3 | 13.2 | 5.8 | 72 |
 | RTX 3070 | 21 | 8 | 10.2 | 9 | 13.7 | 5 | 11 | 6.5 | 52 |
 | RTX 3060 Ti | 21 | 8 | 13.3 | 8 | 11.3 | 3 | 13.3 | 4.4 | 62 |
 | RTX 5060 Ti | 21 | 12 | 9.4 | 6 |  |  | 10.2 | 4.5 | 52 |
@@ -102,23 +102,39 @@ FPS medians with and without Resizable BAR for the game apart: the PCs without i
 
 Measured by the players' own launchers (0.3.21 and later, with sharing on): each PC's last game of 3 minutes or more,
 the first 90 seconds left out; a median of the PCs' medians, for groups of 3 PCs or more.
+
+### PCs with Resizable BAR on (launcher 0.3.50 or later): 142 PCs
+
+| | FPS |
+|---|---|
+| **Base** (the game's own frames), median | **12.8** |
+| Base, the fastest quarter | 16.2 |
+| Base, the slowest 5 % of each game | 6.5 |
+| **With frame generation**, median | **23.8 FPS on the screen (11.9 FPS base, 73 PCs that played with it)** |
+
+| Base FPS | 10 or more | 15 or more | 20 or more | 30 or more |
+|---|---|---|---|---|
+| Share of these PCs | 77% | 30% | 15% | 10% |
+
+The figures below count every PC, with Resizable BAR or without.
+
 **192 PCs measured with launcher 0.3.50 or later**: 12.5 FPS median, 16.2 for the fastest quarter, 5.6 in the slowest 5 %; about **19.5 FPS on the screen** with the frame generation each PC played with.
 
 | The game's own FPS | 10 or more | 15 or more | 20 or more | 30 or more |
 |---|---|---|---|---|
 | Share of these PCs | 72% | 30% | 16% | 11% |
 
-**363 PCs measured since 0.3.21 (older, slower engines included)**: 12.5 FPS median, 17.6 for the fastest quarter, 5.1 in the slowest 5 %; about **15.4 FPS on the screen** with the frame generation each PC played with.
+**364 PCs measured since 0.3.21 (older, slower engines included)**: 12.5 FPS median, 17.8 for the fastest quarter, 5.1 in the slowest 5 %; about **15.5 FPS on the screen** with the frame generation each PC played with.
 
 | The game's own FPS | 10 or more | 15 or more | 20 or more | 30 or more |
 |---|---|---|---|---|
-| Share of these PCs | 69% | 35% | 21% | 14% |
+| Share of these PCs | 70% | 35% | 21% | 14% |
 
-**With Resizable BAR for the game: 12.8 FPS median (247 PCs) with it; 12.1 FPS median (90 PCs) without it.** Setup in Julia's Launcher turns it on in NVIDIA's driver; the BIOS side is the player's (the launcher's guide shows how).
+**With Resizable BAR for the game: 12.8 FPS median (248 PCs) with it; 12.1 FPS median (90 PCs) without it.** Setup in Julia's Launcher turns it on in NVIDIA's driver; the BIOS side is the player's (the launcher's guide shows how).
 
 | Preset | PCs measured | FPS median | FPS slowest 5 % |
 |---|---|---|---|
-| Recommended | 109 | 13.7 | 6.1 |
+| Recommended | 110 | 13.8 | 6.2 |
 | Ultra Low | 81 | 11.1 | 3.3 |
 | Fastest | 67 | 12.2 | 6.6 |
 | Modest PC | 41 | 11.5 | 4.3 |
@@ -131,7 +147,7 @@ the first 90 seconds left out; a median of the PCs' medians, for groups of 3 PCs
 | Series | PCs measured | FPS median, ReBAR on | PCs | FPS median, ReBAR off | PCs | FPS median, all |
 |---|---|---|---|---|---|---|
 | RTX 30 | 87 | 11.9 | 61 | 11.6 | 24 | 11.9 |
-| RTX 50 | 77 | 11.9 | 59 | 13.2 | 9 | 11.9 |
+| RTX 50 | 78 | 12.1 | 60 | 13.2 | 9 | 12.1 |
 | RTX 40 | 77 | 12.9 | 66 | 14.7 | 7 | 12.9 |
 | Radeon RX 6000 | 25 | 13.6 | 18 | 22.8 | 6 | 14.7 |
 | Radeon RX 7000 | 24 | 13.4 | 14 | 14.3 | 6 | 13.4 |
