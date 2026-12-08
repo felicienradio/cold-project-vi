@@ -1,10 +1,10 @@
 ## Julia's Launcher {tag} is out 🚀
 
-⚡ **larp-amd is faster**: our version adds **42 performance improvements from LARP** (LarpCity) to larp-amd 4.6.1. It downloads once more by itself (127 MB).
+🌃 **A new look, Leonida night**: night navy and cyan, the pages as tabs across the top, and a new Home with the picture across the whole window and PLAY in a dock at the bottom.
 
-📊 **The FPS page is made over**: average, max, min and 1% low FPS, FPS over time, comparisons by card, preset, upscaler and frame generation, in real graphs: https://vi.felicien.xyz/#fps
+🎮 **Controls**: change your keys, mouse buttons and controller buttons right in the launcher, with pictures of your keyboard (AZERTY too), your mouse and your controller. Saved at once, used at the next game.
 
-🎯 Each game now sends the settings it really ran with, so the figures say exactly what was measured.
+🕹️ **Xbox, PS5 and PS4** controllers each have their own buttons. Keyboard and mouse work now; larp-amd uses the controller's buttons from its next update.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
