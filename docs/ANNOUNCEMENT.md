@@ -1,12 +1,10 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔐 **Sign in with Discord**: a Discord account is now needed to use the launcher. Sign in once when it opens (your browser opens Discord, then come back) and it stays signed in.
+⚡ **larp-amd is faster**: our version adds **42 performance improvements from LARP** (LarpCity) to larp-amd 4.6.1. It downloads once more by itself (127 MB).
 
-💬 **The community first**: Home now has a Discord band (join the server, share a screen, the live chat, the players online), a Discord button beside PLAY, and the **latest screens** in two big rows.
+📊 **The FPS page is made over**: average, max, min and 1% low FPS, FPS over time, comparisons by card, preset, upscaler and frame generation, in real graphs: https://vi.felicien.xyz/#fps
 
-✨ **A new logo**: Julia Launcher, in the launcher, on the website and on the bot.
-
-🎨 Also since 0.4.0: the launcher, the website and its panel share one look (**Leonida** made over), and the website is in English, French, Spanish and German.
+🎯 Each game now sends the settings it really ran with, so the figures say exactly what was measured.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).

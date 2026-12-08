@@ -1,14 +1,12 @@
-## Julia's Launcher 0.4.2 já saiu 🚀
+## Julia's Launcher 0.4.4 já saiu 🚀
 
-🔐 **Ligar com o Discord**: e preciso agora uma conta Discord para usar o launcher. Liga-te uma vez quando ele abre (o navegador abre o Discord, depois volta) e fica ligado.
+⚡ **O larp-amd esta mais rapido**: a nossa versao junta **42 melhorias de desempenho do LARP** (LarpCity) ao larp-amd 4.6.1. Descarrega-se sozinho mais uma vez (127 MB).
 
-💬 **A comunidade a frente**: o Inicio tem agora uma faixa Discord (entrar no servidor, partilhar um screen, o chat ao vivo, os jogadores online), um botao Discord ao lado de JOGAR, e os **ultimos screens** em duas filas grandes.
+📊 **A pagina de FPS foi refeita**: FPS medio, max, min e 1% low, a evolucao no tempo, comparacoes por placa, preset, upscaler e geracao de frames, em graficos a serio: https://vi.felicien.xyz/#fps
 
-✨ **Um novo logo**: Julia Launcher, no launcher, no site e no bot.
-
-🎨 E desde a 0.4.0: o launcher, o site e o seu painel tem o mesmo visual (**Leonida** refeito), e o site esta em ingles, frances, espanhol e alemao.
+🎯 Cada jogo envia agora as definicoes com que correu de facto: os numeros dizem exatamente o que foi medido.
 
 **Instalar**
 🔄 Desde a 0.3.29 instala-se sozinho em 5 minutos com o jogo fechado; antes disso, descarrega-o uma vez (em baixo).
-📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-0.4.2.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
+📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-0.4.4.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
 🛡️ Se o Windows Defender disser que o launcher e uma ameaca (Wacatac): e um falso alarme com programas sem assinatura. Seguranca do Windows > Historico de protecao > Permitir; ja o reportamos a Microsoft.
