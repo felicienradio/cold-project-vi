@@ -1,4 +1,9 @@
-Julia's Launcher 0.4.15: the shader cache really leaves C:; 0.4.14: Online accounts, your money kept by the server; 0.4.13: a fix for the white ONLINE window on a scaled screen; 0.4.12: your games' FPS are measured again; 0.4.11: the shader cache follows the drive you picked; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.16: Online shows the game again, in your language; 0.4.15: the shader cache really leaves C:; 0.4.14: Online accounts, your money kept by the server; 0.4.13: a fix for the white ONLINE window on a scaled screen; 0.4.12: your games' FPS are measured again; 0.4.11: the shader cache follows the drive you picked; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+
+- ONLINE: the game stayed a white window with its picture in a small box at the bottom left, and never reached the city. larp draws the game in the first visible window of the program, and the Online client's chat box (topmost) was taken for it. The box (Online client 0.6.1) now only appears once you are in the city, and goes away completely when it has nothing to show.
+- ONLINE: the game was in the language of whoever shared the starting save. Your own game settings (language, subtitles) from the story are now used.
+- NVIDIA: 'device removed' crashes (-2005270523) come from the driver's shader memory (512 MB) filling up. Setup has a new step, 'Bigger shader memory in the NVIDIA driver', that sets 2048 MB for larp.exe (LarpCity's own nv-profile; Windows asks for permission).
+- Setup no longer shows the old build-from-source steps (Rust, Visual Studio, Build VIctory, Belobug's AMD engine): their buttons could only fail since larp became the only engine.
 
 - Storage: after "Move to another drive", an engine shader cache could still stay on C:. It was only moved when the launcher opened, so not if the game was already running, and an empty folder left on C: kept it there for good. Now it is moved after each game too, and an empty leftover no longer counts. Nothing is compiled again.
 

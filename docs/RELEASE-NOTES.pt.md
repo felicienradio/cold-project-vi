@@ -1,4 +1,9 @@
-Julia's Launcher 0.4.15: a cache de shaders sai mesmo do C:; 0.4.14: contas Online, o teu dinheiro guardado pelo servidor; 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.16: o Online volta a mostrar o jogo, na tua lingua; 0.4.15: a cache de shaders sai mesmo do C:; 0.4.14: contas Online, o teu dinheiro guardado pelo servidor; 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- ONLINE: o jogo ficava numa janela branca com a imagem numa caixa pequena em baixo a esquerda, e nunca chegava a cidade. O larp desenha o jogo na primeira janela visivel do programa, e a caixa de chat do cliente Online (sempre por cima) era tomada por ela. A caixa (cliente Online 0.6.1) so aparece agora quando estas na cidade, e desaparece de todo quando nao tem nada para mostrar.
+- ONLINE: o jogo ficava na lingua de quem partilhou o save inicial. Agora usa as tuas proprias definicoes do jogo (lingua, legendas) do modo historia.
+- NVIDIA: os crashes 'device removed' (-2005270523) vem da memoria de shaders do driver (512 MB) a encher. O Preparar tem um passo novo, 'Mais memoria de shaders no driver da NVIDIA', que poe 2048 MB para o larp.exe (o nv-profile da propria LarpCity; o Windows pede autorizacao).
+- O Preparar ja nao mostra os passos antigos de compilacao (Rust, Visual Studio, Compilar o VIctory, motor AMD do Belobug): os botoes deles so podiam falhar desde que o larp e o unico motor.
 
 - Armazenamento: depois de "Mudar para outro disco", a cache de shaders do motor ainda podia ficar no C:. So era movida ao abrir o launcher, por isso nao se o jogo ja estivesse a correr, e uma pasta vazia deixada no C: prendia-a la para sempre. Agora e movida tambem depois de cada jogo, e uma pasta vazia ja nao conta. Nada e compilado de novo.
 
