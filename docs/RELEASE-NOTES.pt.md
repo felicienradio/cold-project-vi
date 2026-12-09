@@ -1,4 +1,7 @@
-Julia's Launcher 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido, jogadores do Online mais fluidos; 0.4.10: o ONLINE arranca tao depressa como o modo historia; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- ONLINE: num ecra com escala de 125 % ou 150 %, o jogo podia ficar numa janela branca com a imagem pequena num canto. O cliente Online (0.5.1) ja nao cria a sua janela antes da do jogo, o que impedia o jogo de escolher a escala.
+- Se o launcher fechar sozinho, o que aconteceu e-nos enviado no arranque seguinte, para o corrigirmos sem te pedir ficheiros.
 
 - FPS: desde o motor da LarpCity (0.4.8), o launcher deixou de ler os FPS dos teus jogos no log, por isso "O teu ultimo jogo" e os numeros reais do site ficaram no motor antigo. Cada jogo de 3 minutos ou mais volta a ser medido, e o site mostra agora so os jogos da LarpCity.
 
