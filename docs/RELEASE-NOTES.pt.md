@@ -1,4 +1,6 @@
-Julia's Launcher 0.4.14: contas Online, o teu dinheiro guardado pelo servidor; 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.15: a cache de shaders sai mesmo do C:; 0.4.14: contas Online, o teu dinheiro guardado pelo servidor; 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- Armazenamento: depois de "Mudar para outro disco", a cache de shaders do motor ainda podia ficar no C:. So era movida ao abrir o launcher, por isso nao se o jogo ja estivesse a correr, e uma pasta vazia deixada no C: prendia-a la para sempre. Agora e movida tambem depois de cada jogo, e uma pasta vazia ja nao conta. Nada e compilado de novo.
 
 - Online, passo seguinte: cada jogador tem agora uma conta no servidor, guardada entre jogos: o teu dinheiro (5 000 $ para comecar), o teu tempo de jogo e onde paraste. O F6 mostra o teu dinheiro ao lado do ping (cliente Online 0.6.0). O dinheiro ainda nao se gasta no jogo: e a base para os trabalhos, as lojas e as recompensas.
 
