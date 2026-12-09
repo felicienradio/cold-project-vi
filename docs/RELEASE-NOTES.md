@@ -1,4 +1,7 @@
-Julia's Launcher 0.4.10: ONLINE starts as fast as story mode; 0.4.9: the Online client inside the game, AMD driver frame generation on Radeon, the game window named and with the GTA VI icon; 0.4.8: one engine, LarpCity's larp v1.3.0; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.11: the shader cache follows the drive you picked, smoother Online players; 0.4.10: ONLINE starts as fast as story mode; 0.4.9: the Online client inside the game, AMD driver frame generation on Radeon; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+
+- Storage: after "Move to another drive", the shader cache of the engine stayed on C:. It now follows the drive you picked: an old one is moved there once when the launcher starts, and the shaders are kept, nothing is compiled again.
+- Online client 0.5.0: other players glide smoothly instead of jumping at every packet, the same at any FPS, and take much less bandwidth once the server is updated.
 
 - ONLINE no longer starts the game as if for the very first time (a long white window): it now uses the same game storage as story mode, as it already did for the shaders and pipelines. Nothing is compiled again; your story saves and the online saves stay apart.
 
@@ -113,24 +116,3 @@ Julia's Launcher 0.4.10: ONLINE starts as fast as story mode; 0.4.9: the Online 
 - FLIP MY CAR UPRIGHT, BOOST MY CAR, VEHICLE TAKES NO DAMAGE; TIME OF DAY, FREEZE TIME, WEATHER (any, held), GAME SPEED (slow motion); THROW THE CARS / THE PEOPLE AROUND UP, CLEAR THE AREA.
 - Radeon RX 9000: AMD's shader compiler also faulted (amdxc64.dll+0x861b9f) on the compute pipelines of 7b956e1f6d56609f, a4df980a1c65fdbe and 842de0c32bc8dcc5: left out on those cards. A shader it faults on is now written down at the crash (compiler-crashes.txt beside the pipelines) and left out from the next start, so a new one costs one start instead of every start.
 - The engine's functions come from VIper's map (the Whiplash contribution, LGPL), each checked against its bytes before use. Tested in a game during the opening scene at home: every one ran (a Banshee spawned with Jason in it, 65 weapons given, 22:00, 17 people thrown up) and the game went on; noclip's keys, the weather list and driving a spawned car are still to be tried by hand.
-
-- F8 has a trainer at the top. INVINCIBLE (no damage, up again when downed, health filled again), INFINITE AMMO (no reloading, the reserve never runs out), INFINITE STAMINA, NEVER WANTED (the police ignore your crimes; a mission that changes it is undone within half a second), RUN SPEED (1.0x to 2.0x), HEAL NOW, WANTED LEVEL (Left/Right a star off or on, or type 0-6), ALLOW WEAPONS.
-- The game's own cheats, found in its cheat handler, in F8 too: HEALTH+ARMOUR+CAR, NEXT WEATHER, SPAWN CAR (the 8 cars of its vehicle cheats) and REPAIR MY CAR.
-- What you switch on is kept in mods\trainer.txt and is on again at the next start. Every function the trainer calls is checked first; on another build of the game only the cheats whose functions moved are off. The keys and the full list: docs/CHEATS.md. The trainer's map of the game is VIper's (the Whiplash contribution, LGPL).
-- In Jason's neighbourhood the game itself keeps weapons away and the wanted level at 0; the menu says so. Tested at home; outdoors and with Lucia it is still to be checked.
-- Radeon cards: the game's instance lists that begin off 16 bytes were read as zeros and objects vanished; they are now made raw views moved to their first byte (Whiplash's fix, VICTORY_RAW_UNALIGNED), on by itself on Radeon. It changes nothing on NVIDIA.
-
-- Pressing Numpad 1-9 (or Alt + 1-9) in the game to mark a problem now also saves a picture of the screen (in the launcher's photos folder; kept 14 days). A game's log sent to edupode takes the last 3 of them, as small JPEGs (about 70 KB each).
-- Report a problem: one window, four steps (where, what happened, up to 3 pictures, your words) and one Send button. The last marks' pictures are picked already; a picture from a file or of the launcher can be added. A public GitHub report is a choice, off by default.
-- FPS measured from the whole log, in play only (1,500 draws a frame and more, not menus or loading screens), with the frame's CPU and GPU time and the frame generation used. Hardware & ID shows FPS by card series and by frame generation.
-
-- Modest PC and Ultra Low draw at 540p again. At 720p (0.3.50) Modest PC without frame generation fell from 11.7 to 8.1 FPS in your reports: the CPU's work rose from 38 to 58 ms a frame, as the engine copies twice the pixels between the game's memory and the card.
-- VIctory frame generation goes up to 4X (Play page and F1). At 5X-10X the card took 40-2000 ms a frame and the game itself fell to 4-8 FPS (0.3.50 reports). A saved 6X-10X plays as 4X. DLSS Frame Generation keeps 2X-6X.
-- F8: a cheats menu (experimental). It searches the game's memory for a value you type (money, health), narrows it down, and sets or freezes it. Mods: DLLs in the mods folder beside victory.exe add their own lines to it (docs/MODS.md).
-
-- The start crash at victory-image.dll+0x2224517 (a GTX 1050 and an RTX 3070 player, 30 games of 29/11/2026): Windows refused to open a game file (game files) another program held open for writing, such as a download manager (client seeding the game folder or an antivirus. Game files are now opened sharing writes, and asked for again for up to 5 seconds.
-- PC test: once per PC (again when its parts change) the launcher measures its processor and memory for 3 seconds (edupode's PC = 100). The game waits on the CPU, not the card, so under 60 the automatic settings add the game's lighter settings (shorter object distances, fewer small objects); 60 and up get Recommended as it ran best on edupode's PC.
-- Modest PC and Ultra Low draw at 720p, not 540p, on cards of 8 GB or more: 540p gave no frames back (RTX x60: 10.2 FPS on the 540p presets, 11.2 at 720p) and made the picture very soft.
-- Tested and not used: VICTORY_ALLOCATOR_TRIM (more memory, more hitches).
-
-- Older versions: https://github.com/felicienradio/cold-project-vi/releases

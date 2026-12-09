@@ -1,4 +1,7 @@
-Julia's Launcher 0.4.10: o ONLINE arranca tao depressa como o modo historia; 0.4.9: o cliente Online dentro do jogo, geracao de frames do driver AMD numa Radeon, a janela do jogo com nome e o icone do GTA VI; 0.4.8: um so motor, o larp da LarpCity v1.3.0; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.11: a cache de shaders segue o disco escolhido, jogadores do Online mais fluidos; 0.4.10: o ONLINE arranca tao depressa como o modo historia; 0.4.9: o cliente Online dentro do jogo, geracao de frames do driver AMD numa Radeon; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- Armazenamento: depois de "Mudar para outro disco", a cache de shaders do motor ficava no C:. Agora segue o disco escolhido: uma antiga e movida para la uma vez ao abrir o launcher, e os shaders ficam, nada e compilado de novo.
+- Cliente Online 0.5.0: os outros jogadores deslizam suavemente em vez de saltar a cada pacote, igual com quaisquer FPS, e gastam muito menos rede quando o servidor for atualizado.
 
 - O ONLINE ja nao arranca o jogo como se fosse a primeira vez (uma janela branca longa): usa agora o mesmo armazenamento do jogo que o modo historia, como ja fazia para os shaders e os pipelines. Nada e compilado de novo; os saves da historia e os do online continuam separados.
 
@@ -112,24 +115,3 @@ Julia's Launcher 0.4.10: o ONLINE arranca tao depressa como o modo historia; 0.4
 - FLIP MY CAR UPRIGHT, BOOST MY CAR, VEHICLE TAKES NO DAMAGE; TIME OF DAY, FREEZE TIME, WEATHER (qualquer, mantido), GAME SPEED (câmara lenta); THROW THE CARS / THE PEOPLE AROUND UP, CLEAR THE AREA.
 - Radeon RX 9000: o compilador de shaders da AMD também falhava (amdxc64.dll+0x861b9f) nos pipelines de 7b956e1f6d56609f, a4df980a1c65fdbe e 842de0c32bc8dcc5: ficam de fora nessas placas. Um shader em que falhe passa a ser apontado no crash (compiler-crashes.txt ao lado dos pipelines) e fica de fora a partir do arranque seguinte: um novo custa um arranque em vez de todos.
 - As funções do jogo vêm do mapa do VIper (a contribuição do Whiplash, LGPL), cada uma comparada com os seus bytes antes de ser usada. Testado num jogo, na cena de abertura em casa: todas correram (um Banshee criado com o Jason lá dentro, 65 armas dadas, 22:00, 17 pessoas atiradas ao ar) e o jogo continuou; as teclas do noclip, a lista de climas e conduzir um carro criado ainda falta experimentar à mão.
-
-- O F8 tem um trainer no topo. INVINCIBLE (nenhum dano, levanta-te quando cais, volta a encher a vida), INFINITE AMMO (sem recarregar, a reserva nunca acaba), INFINITE STAMINA, NEVER WANTED (a polícia ignora os teus crimes; se uma missão o mudar, volta em meio segundo), RUN SPEED (1.0x a 2.0x), HEAL NOW, WANTED LEVEL (Esquerda/Direita tira ou põe uma estrela, ou escreve 0-6), ALLOW WEAPONS.
-- Os cheats do próprio jogo, encontrados na função dos códigos de cheat, também no F8: HEALTH+ARMOUR+CAR, NEXT WEATHER, SPAWN CAR (os 8 carros dos cheats do jogo) e REPAIR MY CAR.
-- O que ligares fica em mods\trainer.txt e volta ligado no arranque seguinte. Cada função que o trainer chama é verificada antes; noutra versão do jogo só se desligam os cheats cujas funções mudaram. As teclas e a lista toda: docs/CHEATS.pt.md. O mapa do jogo é o do VIper (o Whiplash, LGPL).
-- Na vizinhança do Jason o próprio jogo não deixa pegar em armas e mantém o procurado em 0; o menu avisa. Testado em casa; fora de casa e com a Lucia ainda falta ver.
-- Placas Radeon: as listas de objetos do jogo que não começam alinhadas a 16 bytes eram lidas como zeros e os objetos desapareciam; agora são vistas raw movidas para o primeiro byte (a correção do Whiplash, VICTORY_RAW_UNALIGNED), ligada sozinha nas Radeon. Na NVIDIA não muda nada.
-
-- Carregar no Numpad 1-9 (ou Alt + 1-9) no jogo para marcar um problema guarda também uma foto do ecrã (na pasta photos do launcher; guardada 14 dias). A log de um jogo enviada ao edupode leva as últimas 3, em JPEG pequeno (cerca de 70 KB cada).
-- Reportar um problema: uma janela, quatro passos (onde, o que aconteceu, até 3 fotos, as tuas palavras) e um botão Enviar. As fotos das últimas marcas já vêm escolhidas; dá para juntar uma imagem ou um print do launcher. O relatório público no GitHub é opcional, desligado por defeito.
-- FPS medidos a partir da log inteira, só em jogo (1500 objetos por frame ou mais, sem menus nem carregamentos), com o tempo de CPU e de GPU por frame e a geração de frames usada. Hardware & ID mostra os FPS por série de placa e por geração de frames.
-
-- PC modesto e Ultra baixo voltam a desenhar a 540p. A 720p (0.3.50) o PC modesto sem geração de frames caiu de 11,7 para 8,1 FPS nos vossos relatórios: o trabalho do processador subiu de 38 para 58 ms por frame, porque o motor copia o dobro dos píxeis entre a memória do jogo e a placa.
-- A geração de frames VIctory vai até 4X (página Jogar e F1). De 5X a 10X a placa demorava 40-2000 ms por frame e o próprio jogo caía para 4-8 FPS (relatórios da 0.3.50). Um 6X-10X guardado joga como 4X. O DLSS Frame Generation mantém 2X-6X.
-- F8: um menu de cheats (experimental). Procura na memória do jogo o valor que escreves (dinheiro, vida), filtra, e altera-o ou congela-o. Mods: DLLs na pasta mods ao lado do victory.exe acrescentam-lhe linhas (docs/MODS.md).
-
-- O crash no arranque em victory-image.dll+0x2224517 (um jogador de GTX 1050 e um de RTX 3070, 30 jogos a 29/11/2026): o Windows recusava abrir um ficheiro do jogo (game files) que outro programa tinha aberto para escrita, como um gestor de downloads ou um antivírus. Os ficheiros do jogo passam a ser abertos partilhando a escrita, e pedidos de novo durante até 5 segundos.
-- Teste do PC: uma vez por PC (de novo quando as peças mudam) o launcher mede o processador e a memória durante 3 segundos (PC do edupode = 100). O jogo espera pelo processador, não pela placa, por isso abaixo de 60 as definições automáticas juntam as definições mais leves do jogo (objetos a menor distância, menos objetos pequenos); de 60 para cima fica o Recomendado como correu melhor no PC do edupode.
-- PC modesto e Ultra baixo desenham a 720p, não 540p, em placas de 8 GB ou mais: os 540p não davam frames (RTX x60: 10,2 FPS nos presets a 540p, 11,2 a 720p) e deixavam a imagem muito suave.
-- Testado e não usado: VICTORY_ALLOCATOR_TRIM (mais memória, mais engasgos).
-
-- Versoes mais antigas: https://github.com/felicienradio/cold-project-vi/releases
