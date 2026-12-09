@@ -1,4 +1,6 @@
-Julia's Launcher 0.4.17: o Online ja nao para ao fim de um minuto; 0.4.16: o Online volta a mostrar o jogo, na tua lingua; 0.4.15: a cache de shaders sai mesmo do C:; 0.4.14: contas Online, o teu dinheiro guardado pelo servidor; 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.18: o Online volta sozinho depois de uma queda ou de um reinicio do servidor; 0.4.17: o Online ja nao para ao fim de um minuto; 0.4.16: o Online volta a mostrar o jogo, na tua lingua; 0.4.15: a cache de shaders sai mesmo do C:; 0.4.14: contas Online, o teu dinheiro guardado pelo servidor; 0.4.13: correcao da janela branca do ONLINE num ecra com escala; 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- ONLINE: quando a ligacao cai ou o servidor reinicia, o jogo volta agora sozinho ao servidor em poucos segundos, sem sair do jogo. O launcher tem de ficar aberto: e ele que pede um novo bilhete para o jogo (cliente Online 0.7.0). Depois de um ban ou de uma expulsao por um admin, nada volta.
 
 - ONLINE: o jogo parava ao fim de mais ou menos um minuto (erro -1073741819). A caixa do cliente Online crashava ao desenhar um texto vazio, a distancia de um jogador cuja posicao ainda nao e conhecida. Corrigido no cliente Online 0.6.2.
 

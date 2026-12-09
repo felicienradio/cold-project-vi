@@ -1,4 +1,6 @@
-Julia's Launcher 0.4.17: Online no longer stops after a minute; 0.4.16: Online shows the game again, in your language; 0.4.15: the shader cache really leaves C:; 0.4.14: Online accounts, your money kept by the server; 0.4.13: a fix for the white ONLINE window on a scaled screen; 0.4.12: your games' FPS are measured again; 0.4.11: the shader cache follows the drive you picked; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.18: Online comes back by itself after a drop or a server restart; 0.4.17: Online no longer stops after a minute; 0.4.16: Online shows the game again, in your language; 0.4.15: the shader cache really leaves C:; 0.4.14: Online accounts, your money kept by the server; 0.4.13: a fix for the white ONLINE window on a scaled screen; 0.4.12: your games' FPS are measured again; 0.4.11: the shader cache follows the drive you picked; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+
+- ONLINE: when the connection drops or the server restarts, the game now comes back on the server by itself within a few seconds, without leaving the game. The launcher must stay open: it asks for a new ticket for the game (Online client 0.7.0). After a ban or a kick by an admin, nothing comes back.
 
 - ONLINE: the game stopped about a minute in (error -1073741819). The Online client's box crashed drawing an empty text, the distance of a player whose position is not known yet. Fixed in the Online client 0.6.2.
 
