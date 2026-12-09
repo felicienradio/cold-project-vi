@@ -1,4 +1,6 @@
-Julia's Launcher 0.4.11: a cache de shaders segue o disco escolhido, jogadores do Online mais fluidos; 0.4.10: o ONLINE arranca tao depressa como o modo historia; 0.4.9: o cliente Online dentro do jogo, geracao de frames do driver AMD numa Radeon; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.12: os FPS dos teus jogos voltam a ser medidos; 0.4.11: a cache de shaders segue o disco escolhido, jogadores do Online mais fluidos; 0.4.10: o ONLINE arranca tao depressa como o modo historia; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- FPS: desde o motor da LarpCity (0.4.8), o launcher deixou de ler os FPS dos teus jogos no log, por isso "O teu ultimo jogo" e os numeros reais do site ficaram no motor antigo. Cada jogo de 3 minutos ou mais volta a ser medido, e o site mostra agora so os jogos da LarpCity.
 
 - Armazenamento: depois de "Mudar para outro disco", a cache de shaders do motor ficava no C:. Agora segue o disco escolhido: uma antiga e movida para la uma vez ao abrir o launcher, e os shaders ficam, nada e compilado de novo.
 - Cliente Online 0.5.0: os outros jogadores deslizam suavemente em vez de saltar a cada pacote, igual com quaisquer FPS, e gastam muito menos rede quando o servidor for atualizado.
