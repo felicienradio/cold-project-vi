@@ -1,4 +1,6 @@
-Julia's Launcher 0.4.13: a fix for the white ONLINE window on a scaled screen; 0.4.12: your games' FPS are measured again; 0.4.11: the shader cache follows the drive you picked; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.14: Online accounts, your money kept by the server; 0.4.13: a fix for the white ONLINE window on a scaled screen; 0.4.12: your games' FPS are measured again; 0.4.11: the shader cache follows the drive you picked; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+
+- Online, next step: each player now has an account on the server, kept between games: your money (5,000 $ to start), your play time and where you left off. F6 shows your money beside the ping (Online client 0.6.0). Money is not spent in game yet: this is the base the jobs, shops and rewards will build on.
 
 - ONLINE: on a screen scaled to 125 % or 150 %, the game could stay a white window with its picture small in a corner. The Online client (0.5.1) no longer makes its own window before the game's, which kept the game from choosing its scaling.
 - If the launcher closes on its own, what happened is sent to us at its next start, so we can fix it without asking you for files.
@@ -114,10 +116,3 @@ Julia's Launcher 0.4.13: a fix for the white ONLINE window on a scaled screen; 0
 - GIVE ALL WEAPONS gave 46 to 64 items in one call and the game stopped itself a few seconds later, in a worker, through its fatal-error path (image+0x2215c35, a write to 0): all three reports of players who used it in 0.3.54. Given one every 300 ms, the game took 7 of 93 at home: the other 0.3.54 checks all passed before the first was in, so the inventory was filled past its slots. Now it gives one at a time, only what still fits; GIVE WEAPON also checks for a free slot.
 - The weapon lists (GIVE WEAPON, GIVE ALL) leave out UNARMED, the balls, the camera, binoculars, metal detector, fishing rod, gas can, Easter egg, flashlight and disc, the 13 items with no name, and repeated names: 131 entries became 93.
 - Tested in a game at home (in the opening scene): GIVE ALL gave 7 and the game went on for minutes after; the players' games stopped within seconds.
-
-- F8 has sections: PLAYER, WEAPONS, VEHICLES, TELEPORT, WORLD, CHAOS. In a list line Left/Right goes one by one, Page Up/Down ten at a time, a letter jumps to the next name starting with it.
-- SPAWN VEHICLE: any of the game's 327 vehicles by its name (the game's vehicle cheat loads it) and the player is put in it. GIVE WEAPON / GIVE ALL WEAPONS: any of its 131 weapons, 9999 rounds, drawn at once.
-- NOCLIP (W A S D, Space up, Ctrl down, Shift faster; with the vehicle when in one), TO THE MAP WAYPOINT, 10 M AHEAD, SAVE THIS PLACE / GO TO PLACE (teleports.txt in the mods folder).
-- FLIP MY CAR UPRIGHT, BOOST MY CAR, VEHICLE TAKES NO DAMAGE; TIME OF DAY, FREEZE TIME, WEATHER (any, held), GAME SPEED (slow motion); THROW THE CARS / THE PEOPLE AROUND UP, CLEAR THE AREA.
-- Radeon RX 9000: AMD's shader compiler also faulted (amdxc64.dll+0x861b9f) on the compute pipelines of 7b956e1f6d56609f, a4df980a1c65fdbe and 842de0c32bc8dcc5: left out on those cards. A shader it faults on is now written down at the crash (compiler-crashes.txt beside the pipelines) and left out from the next start, so a new one costs one start instead of every start.
-- The engine's functions come from VIper's map (the Whiplash contribution, LGPL), each checked against its bytes before use. Tested in a game during the opening scene at home: every one ran (a Banshee spawned with Jason in it, 65 weapons given, 22:00, 17 people thrown up) and the game went on; noclip's keys, the weather list and driving a spawned car are still to be tried by hand.
