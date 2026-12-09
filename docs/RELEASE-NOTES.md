@@ -1,4 +1,9 @@
-Julia's Launcher 0.4.8: one engine, LarpCity's larp v1.3.0 (its NVIDIA package, or its AMD package on Radeon); 0.4.7: the first step of Online (an Online page with our servers, their ping and who is on them; Home's PLAY becomes STORY MODE beside ONLINE); 0.4.6: the controller buttons set in Controls work in the game (larp-amd with the controller remap); earlier versions: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.9: the Online client inside the game, AMD driver frame generation on Radeon, the game window named and with the GTA VI icon; 0.4.8: one engine, LarpCity's larp v1.3.0 (its NVIDIA package, or its AMD package on Radeon); 0.4.7: the first step of Online; earlier versions: github.com/felicienradio/cold-project-vi/releases.
+
+- Online, next step: the launcher now carries the Online client that runs inside the game (put beside larp for an ONLINE game only; a story game is untouched). In game, T opens the chat and F6 the players; the Online tab shows what the client is doing while the game runs. Online stays closed for now: follow the Discord.
+- Radeon: frame generation can now be the AMD driver's (AMD Fluid Motion Frames) instead of FSR's 2x, which draws a dark patch on the road in front of a driven car on Radeon cards. Pick it on Play: Off, AMD driver or FSR 2x.
+- The game's window is called "Julia's Launcher - GTA 6" and shows the GTA VI icon in the taskbar and Alt+Tab.
+- Credits: larp (LarpCity) and worldsmith by worldsmithh, whose game addresses and methods Online uses.
 
 - One engine from now on: LarpCity's larp v1.3.0 (github.com/larpcity/larp, GPL-3.0), its NVIDIA package or its AMD package on a Radeon card, picked by your card (or by you on Play and Hardware & ID). The edupode and Belobug engines are gone.
 - It downloads once (133 MB, checked against LarpCity's official SHA-256). Its first start prepares the shaders (10-30 minutes), then it starts in seconds. Your saves stay where they are.

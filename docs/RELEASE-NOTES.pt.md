@@ -1,4 +1,9 @@
-Julia's Launcher 0.4.8: um so motor, o larp da LarpCity v1.3.0 (pacote NVIDIA, ou AMD numa Radeon); 0.4.7: o primeiro passo do Online (uma pagina Online com os nossos servidores, o ping e quem esta neles; o JOGAR do Inicio passa a MODO HISTORIA ao lado de ONLINE); 0.4.6: os botoes do comando escolhidos em Controlos funcionam no jogo (larp-amd com a troca de botoes); versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.9: o cliente Online dentro do jogo, geracao de frames do driver AMD numa Radeon, a janela do jogo com nome e o icone do GTA VI; 0.4.8: um so motor, o larp da LarpCity v1.3.0 (pacote NVIDIA, ou AMD numa Radeon); 0.4.7: o primeiro passo do Online; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- Online, passo seguinte: o launcher traz agora o cliente Online que corre dentro do jogo (posto ao lado do larp so para um jogo ONLINE; um jogo de historia fica igual). No jogo, T abre o chat e F6 os jogadores; o separador Online mostra o que o cliente esta a fazer enquanto o jogo corre. O Online continua fechado por agora: segue o Discord.
+- Radeon: a geracao de frames pode agora ser a do driver AMD (AMD Fluid Motion Frames) em vez do FSR 2x, que desenha uma mancha escura na estrada a frente de um carro conduzido nas Radeon. Escolhe em Jogar: Desligado, Driver AMD ou FSR 2x.
+- A janela do jogo chama-se "Julia's Launcher - GTA 6" e mostra o icone do GTA VI na barra de tarefas e no Alt+Tab.
+- Creditos: larp (LarpCity) e worldsmith by worldsmithh, cujos enderecos e metodos do jogo o Online usa.
 
 - Um so motor a partir de agora: o larp da LarpCity v1.3.0 (GPL-3.0), o pacote NVIDIA ou o pacote AMD numa Radeon, escolhido pela tua placa. Os motores edupode e Belobug saem.
 - Descarrega-se uma vez (133 MB, verificado com o SHA-256 oficial). O primeiro arranque prepara os shaders (10-30 minutos). Os teus saves ficam onde estavam.
