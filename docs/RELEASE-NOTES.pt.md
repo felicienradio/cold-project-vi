@@ -1,4 +1,6 @@
-Julia's Launcher 0.4.9: o cliente Online dentro do jogo, geracao de frames do driver AMD numa Radeon, a janela do jogo com nome e o icone do GTA VI; 0.4.8: um so motor, o larp da LarpCity v1.3.0 (pacote NVIDIA, ou AMD numa Radeon); 0.4.7: o primeiro passo do Online; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+Julia's Launcher 0.4.10: o ONLINE arranca tao depressa como o modo historia; 0.4.9: o cliente Online dentro do jogo, geracao de frames do driver AMD numa Radeon, a janela do jogo com nome e o icone do GTA VI; 0.4.8: um so motor, o larp da LarpCity v1.3.0; versoes anteriores: github.com/felicienradio/cold-project-vi/releases.
+
+- O ONLINE ja nao arranca o jogo como se fosse a primeira vez (uma janela branca longa): usa agora o mesmo armazenamento do jogo que o modo historia, como ja fazia para os shaders e os pipelines. Nada e compilado de novo; os saves da historia e os do online continuam separados.
 
 - Online, passo seguinte: o launcher traz agora o cliente Online que corre dentro do jogo (posto ao lado do larp so para um jogo ONLINE; um jogo de historia fica igual). No jogo, T abre o chat e F6 os jogadores; o separador Online mostra o que o cliente esta a fazer enquanto o jogo corre. O Online continua fechado por agora: segue o Discord.
 - Radeon: a geracao de frames pode agora ser a do driver AMD (AMD Fluid Motion Frames) em vez do FSR 2x, que desenha uma mancha escura na estrada a frente de um carro conduzido nas Radeon. Escolhe em Jogar: Desligado, Driver AMD ou FSR 2x.
