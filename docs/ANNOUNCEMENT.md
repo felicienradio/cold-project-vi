@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔧 **Online fixes.** Going back on the phone keeps the app you were in, and a vehicle from the admin menu that falls into water is made again on another side of you. Also in recent versions: the launcher no longer freezes ("Not responding"), its log is on disk, the Online phone (F4) and shared police.
+🔧 **New engines: VODKA 0.5.5 and LarpCity 1.3.1-rc.4.** Starts in about 10 s once the shaders are built, a smoother mouse and fewer crashes. The first start after the update rebuilds part of the shaders once (a few minutes). Also recent: Online phone fixes, no more "Not responding" launcher.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
