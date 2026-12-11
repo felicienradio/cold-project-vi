@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-📱 **Online phone and shared police.** F4 opens a phone (messages, contacts, map, bank, races, shop), you can send money to other players, and your wanted stars are seen by everyone. Sharper picture settings (DLSS kept on NVIDIA, a Sharp preset), AZERTY/QWERTY key presets, and a test bench that plays the Online by itself for the admins.
+🔧 **Fixes.** The What's new line on Home is up to date again (it still showed 0.4.6), the launcher keeps its log on disk, and the admins' test bench no longer starts a game on its own after giving up. Still in this version: the Online phone (F4), shared police and sharper picture settings from 1.0.1.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
