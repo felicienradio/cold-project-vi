@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🎉 **Version 1 of the launcher.** Story mode on VODKA (NVIDIA RTX) or LarpCity (GTX and Radeon), mouse and keyboard, your own keys. The Online is still being built, open to testers only for now: the Shop gets the game's real vehicle pictures and the Online client is lighter on the processor.
+📱 **Online phone and shared police.** F4 opens a phone (messages, contacts, map, bank, races, shop), you can send money to other players, and your wanted stars are seen by everyone. Sharper picture settings (DLSS kept on NVIDIA, a Sharp preset), AZERTY/QWERTY key presets, and a test bench that plays the Online by itself for the admins.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
