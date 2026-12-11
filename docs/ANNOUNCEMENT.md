@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🎮 **Your controller, your buttons**: the buttons you set in **Controls** now work in the game, on **Xbox, PS5 and PS4** controllers. larp-amd downloads once more by itself (128 MB).
+🎉 **Version 1 of the launcher.** Story mode on VODKA (NVIDIA RTX) or LarpCity (GTX and Radeon), mouse and keyboard, your own keys. The Online is still being built, open to testers only for now: the Shop gets the game's real vehicle pictures and the Online client is lighter on the processor.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
