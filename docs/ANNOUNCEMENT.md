@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔧 **Fixes.** The What's new line on Home is up to date again (it still showed 0.4.6), the launcher keeps its log on disk, and the admins' test bench no longer starts a game on its own after giving up. Still in this version: the Online phone (F4), shared police and sharper picture settings from 1.0.1.
+🔧 **Fix.** The launcher could stop answering ("Not responding") on some PCs while writing in its Activity box: fixed. Also in this version: the What's new line up to date, the launcher's log on disk (luz\logs\launcher.log), the Online phone (F4), shared police and sharper picture settings.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
