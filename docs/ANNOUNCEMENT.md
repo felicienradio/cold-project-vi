@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔧 **Fix.** The launcher could stop answering ("Not responding") on some PCs while writing in its Activity box: fixed. Also in this version: the What's new line up to date, the launcher's log on disk (luz\logs\launcher.log), the Online phone (F4), shared police and sharper picture settings.
+🔧 **Online fixes.** Going back on the phone keeps the app you were in, and a vehicle from the admin menu that falls into water is made again on another side of you. Also in recent versions: the launcher no longer freezes ("Not responding"), its log is on disk, the Online phone (F4) and shared police.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
