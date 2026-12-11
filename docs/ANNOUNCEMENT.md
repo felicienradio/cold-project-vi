@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔧 **Noclip for story mode.** Turn it on in Mods, then press F11 in game to fly through walls when you are stuck. Also recent: shops and mission doors open again with Every door opens, shooting in the hospital wheelchair fixed.
+🌐 **Online: the game's own characters.** Play as Lucia, Jason and the others, with the game's own prompts, shop doors that open, car damage the others see and a lighter crowd. Also recent: Noclip for story mode (F11), shops and mission doors open again.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
