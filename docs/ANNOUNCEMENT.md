@@ -1,6 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🎭 **Online: choosing the game's characters fixed.** Lucia, Jason and the others can now really be picked at the arrival. Also recent: the game's own prompts, shop doors that open and shared car damage in Online, Noclip for story mode (F11).
+⚙️ **New engines.** VODKA 0.6.0 (fewer pauses in cutscenes and busy streets) and LarpCity's final 1.3.1, our fixes kept. New to try: **MiniXS** (NVIDIA and AMD, the best picture), only if you pick it in Settings > Engine. Every engine now comes from our own copy, safe from takedowns.
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
