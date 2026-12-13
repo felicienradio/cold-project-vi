@@ -1,6 +1,9 @@
 ## Julia's Launcher {tag} is out 🚀
 
-⚙️ **New engines.** VODKA 0.6.0 (fewer pauses in cutscenes and busy streets) and LarpCity's final 1.3.1, our fixes kept. New to try: **MiniXS** (NVIDIA and AMD, the best picture), only if you pick it in Settings > Engine. Every engine now comes from our own copy, safe from takedowns.
+⚙️ **VODKA 0.7.0** on NVIDIA: smoother frames, background saves, a first-person FOV setting, ray-tracing fixes. Its shaders are translated again once.
+🔴 **Radeon RX 6000 to 9000**: VODKA can now be tried too (Settings > Engine, VODKA · AMD test). LarpCity AMD stays the default.
+🥃 **Whiskey to try** (NVIDIA RTX): a VODKA fork, faster at native 4K by its author. Only if you pick it in Settings > Engine.
+🧩 **Damaged game file spotted**: the launcher now checks the size of the game's archives and names a file that was only partly copied (the game closed every time it read the missing part).
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
