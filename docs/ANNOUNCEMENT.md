@@ -1,6 +1,7 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🧩 **Copy a damaged game file again**: when a file of the game was only partly copied, PLAY now offers to copy just that file again from your own copy of the game (its folder, or the .zip, .7z or .rar you extracted it from). No need to extract the whole game again.
+🌴 **A new logo**: the Julia Launcher logo is now in the launcher, its icon and the website. The game's window gets the real GTA VI logo.
+🧩 **Check and repair the game's files**: Settings > Engine > More. It finds a game file that is missing or was only partly copied, and copies it again from your own copy of the game (its folder, or the .zip, .7z or .rar you extracted it from).
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
