@@ -1,7 +1,10 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🧩 **Game-command counts are now on by default**: in story mode and Online the launcher counts which game commands the game's scripts call (only each command's number and how often, never its values), sent privately when the game closes. Off any time in Settings > Launcher. Thanks to the first players who said Yes: their counts are already in, and every game helps us name the game's commands to **finish Online**. 🙏
-🔧 Reports now say why a count is missing, so we can fix it on every engine (LarpCity, VODKA, Whiskey).
+🌆 **Online in one shared world** (new, being tried): players near each other see the same traffic, the same pedestrians and the same police. A pedestrian killed on one screen falls on all, and a wanted player sees the same cops as their friends.
+👕 **Real clothes**: other players see what you wear, piece by piece.
+🖥️ **Host your own server**: Online > Host my server. The launcher downloads the server, your server shows in everyone's list, and you get its console (players, kick, ban, admin commands). A ? Help button explains it all.
+🔧 Fixed: since 1.0.16 the Online client could fail to start.
+🔓 **The Online server is now open to the public, to everyone!** Go and try the shared world together, and if something is off (shaking traffic, odd pedestrians, a disconnect) send us your logs with **Report a problem** in the launcher: that is how we see how it works and fix it. 🙏
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
