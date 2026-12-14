@@ -1,10 +1,11 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🌆 **Online in one shared world** (new, being tried): players near each other see the same traffic, the same pedestrians and the same police. A pedestrian killed on one screen falls on all, and a wanted player sees the same cops as their friends.
-👕 **Real clothes**: other players see what you wear, piece by piece.
-🖥️ **Host your own server**: Online > Host my server. The launcher downloads the server, your server shows in everyone's list, and you get its console (players, kick, ban, admin commands). A ? Help button explains it all.
-🔧 Fixed: since 1.0.16 the Online client could fail to start.
-🔓 **The Online server is now open to the public, to everyone!** Go and try the shared world together, and if something is off (shaking traffic, odd pedestrians, a disconnect) send us your logs with **Report a problem** in the launcher: that is how we see how it works and fix it. 🙏
+🔧 **Online crash fixed**: in 1.0.22 the game closed a few seconds after you hosted your area of the shared world. Fixed, and any command still being tried is now dropped on a PC where it crashed.
+🚓 **More of the shared world**: passengers in cars, police on foot and sirens are the same for everyone nearby.
+🐧 **Host your server on Linux**: My server > **Linux** makes a folder with the Linux server and a README. Copy it to your VPS or home PC and run `sh start.sh`; its console is the terminal.
+🖼️ **Sharper textures sooner** (VODKA and Whiskey): on PCs with 12 threads or fewer the engine unpacked textures with only 2 threads. It now gets half your threads (4 on an 8-thread PC).
+📋 **Better reports**: the start of your game is kept in reports too, so we can see loading problems.
+🔓 **The Online server is open to everyone!** Try the shared world together and send us your logs with **Report a problem** in the launcher when something is off. 🙏
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).

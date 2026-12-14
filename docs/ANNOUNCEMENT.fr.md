@@ -1,12 +1,13 @@
-## Julia's Launcher 1.0.22 est sorti 🚀
+## Julia's Launcher 1.0.23 est sorti 🚀
 
-🌆 **Online : un monde partagé** (nouveau, à l'essai) : les joueurs proches voient la même circulation, les mêmes passants et la même police. Un passant tué sur un écran tombe sur tous, et un joueur recherché voit les mêmes flics que ses amis.
-👕 **Les vrais vêtements** : les autres joueurs voient ce que tu portes, pièce par pièce.
-🖥️ **Héberge ton serveur** : Online > Héberger mon serveur. Le launcher télécharge le serveur, ton serveur apparaît dans la liste de tout le monde, et tu as sa console (joueurs, kick, ban, commandes admin). Un bouton ? Aide explique tout.
-🔧 Corrigé : depuis la 1.0.16, le client Online pouvait ne pas démarrer.
-🔓 **Le serveur Online est ouvert au public, à tout le monde !** Allez tester le monde partagé à plusieurs, et en cas de souci (circulation qui tremble, passants bizarres, déconnexion) envoyez-nous vos logs avec **Signaler un problème** dans le launcher : c'est comme ça qu'on voit comment ça marche et qu'on corrige. 🙏
+🔧 **Plantage Online corrigé** : en 1.0.22, le jeu se fermait quelques secondes après avoir hébergé ta zone du monde partagé. C'est corrigé, et une commande encore à l'essai est abandonnée sur un PC où elle a planté.
+🚓 **Plus de monde partagé** : les passagers des voitures, la police à pied et les sirènes sont les mêmes pour tous les joueurs proches.
+🐧 **Héberge ton serveur sous Linux** : Mon serveur > **Linux** prépare un dossier avec le serveur pour Linux et un README. Copie-le sur ton VPS ou ton PC et lance `sh start.sh` ; sa console, c'est le terminal.
+🖼️ **Textures nettes plus vite** (VODKA et Whiskey) : sur les PC de 12 threads ou moins, le moteur décompressait les textures avec seulement 2 threads. Il en a maintenant la moitié des tiens (4 sur un PC à 8 threads).
+📋 **De meilleurs rapports** : le début de ta partie est gardé aussi, pour qu'on voie les soucis de chargement.
+🔓 **Le serveur Online est ouvert à tout le monde !** Allez tester le monde partagé à plusieurs et envoyez-nous vos logs avec **Signaler un problème** dans le launcher en cas de souci. 🙏
 
 **Installer**
 🔄 Depuis la 0.3.29, il s'installe tout seul en 5 minutes quand le jeu est fermé ; avant, télécharge-le une fois (ci-dessous).
-📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.0.22.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
+📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.0.23.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
 🛡️ Si Windows Defender dit que le launcher est une menace (Wacatac) : c'est une fausse alerte sur les programmes non signés. Sécurité Windows > Historique de protection > Autoriser ; nous l'avons signalé à Microsoft.
