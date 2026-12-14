@@ -1,13 +1,10 @@
-## Julia's Launcher 1.0.23 est sorti 🚀
+## Julia's Launcher 1.0.24 est sorti 🚀
 
-🔧 **Plantage Online corrigé** : en 1.0.22, le jeu se fermait quelques secondes après avoir hébergé ta zone du monde partagé. C'est corrigé, et une commande encore à l'essai est abandonnée sur un PC où elle a planté.
-🚓 **Plus de monde partagé** : les passagers des voitures, la police à pied et les sirènes sont les mêmes pour tous les joueurs proches.
-🐧 **Héberge ton serveur sous Linux** : Mon serveur > **Linux** prépare un dossier avec le serveur pour Linux et un README. Copie-le sur ton VPS ou ton PC et lance `sh start.sh` ; sa console, c'est le terminal.
-🖼️ **Textures nettes plus vite** (VODKA et Whiskey) : sur les PC de 12 threads ou moins, le moteur décompressait les textures avec seulement 2 threads. Il en a maintenant la moitié des tiens (4 sur un PC à 8 threads).
-📋 **De meilleurs rapports** : le début de ta partie est gardé aussi, pour qu'on voie les soucis de chargement.
-🔓 **Le serveur Online est ouvert à tout le monde !** Allez tester le monde partagé à plusieurs et envoyez-nous vos logs avec **Signaler un problème** dans le launcher en cas de souci. 🙏
+🍸 **VODKA 0.7.3** (avant 0.7.0) : les textures du jeu se décompressent **deux fois plus vite**, avec des aides en plus sur les PC de 12 threads ou moins : l'image devient nette plus vite après un chargement et en conduisant. Moins de saccades en conduisant, carrés sombres des RTX 40 et ombres corrigés. Les shaders sont refaits une fois à la première partie.
+🏙️ **LarpCity 1.4 à essayer** : la version de test 1.4 de LarpCity (moins de saccades en conduisant, plus de gels sur les cartes de 8 Go) est dans Réglages > Moteur, **LarpCity 1.4 · essai**, avec notre souris dans les menus. LarpCity 1.3.1 reste le moteur par défaut.
+🔓 **Le serveur Online est ouvert à tout le monde !** Envoyez-nous vos logs avec **Signaler un problème** en cas de souci. 🙏
 
 **Installer**
 🔄 Depuis la 0.3.29, il s'installe tout seul en 5 minutes quand le jeu est fermé ; avant, télécharge-le une fois (ci-dessous).
-📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.0.23.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
+📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.0.24.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
 🛡️ Si Windows Defender dit que le launcher est une menace (Wacatac) : c'est une fausse alerte sur les programmes non signés. Sécurité Windows > Historique de protection > Autoriser ; nous l'avons signalé à Microsoft.

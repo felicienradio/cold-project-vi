@@ -1,11 +1,8 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔧 **Online crash fixed**: in 1.0.22 the game closed a few seconds after you hosted your area of the shared world. Fixed, and any command still being tried is now dropped on a PC where it crashed.
-🚓 **More of the shared world**: passengers in cars, police on foot and sirens are the same for everyone nearby.
-🐧 **Host your server on Linux**: My server > **Linux** makes a folder with the Linux server and a README. Copy it to your VPS or home PC and run `sh start.sh`; its console is the terminal.
-🖼️ **Sharper textures sooner** (VODKA and Whiskey): on PCs with 12 threads or fewer the engine unpacked textures with only 2 threads. It now gets half your threads (4 on an 8-thread PC).
-📋 **Better reports**: the start of your game is kept in reports too, so we can see loading problems.
-🔓 **The Online server is open to everyone!** Try the shared world together and send us your logs with **Report a problem** in the launcher when something is off. 🙏
+🍸 **VODKA 0.7.3** (was 0.7.0): the game's textures unpack **twice as fast**, with extra helpers on PCs of 12 threads or fewer, so the picture turns sharp sooner after loading and while driving. Less driving stutter, RTX 40 dark squares and shadows fixed. Shaders are rebuilt once at the first game.
+🏙️ **LarpCity 1.4 to try**: LarpCity's 1.4 test build (less driving stutter, no more freezes on 8 GB cards) is in Settings > Engine as **LarpCity 1.4 · test**, with our menu mouse. LarpCity 1.3.1 stays the default.
+🔓 **The Online server is open to everyone!** Send us your logs with **Report a problem** when something is off. 🙏
 
 **Install**
 🔄 Since 0.3.29 it installs itself within 5 minutes while the game is closed; before that, download it once (below).
