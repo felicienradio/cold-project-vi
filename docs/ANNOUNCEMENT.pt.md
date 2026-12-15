@@ -1,11 +1,11 @@
-## Julia's Launcher 1.0.25 saiu 🚀
+## Julia's Launcher 1.0.26 saiu 🚀
 
-🧍 **Online, se quem quiseres**: a Aparencia da chegada propoe agora as **324 pessoas adultas** do jogo pelo nome. As pre-visualizacoes voltaram, e cada personagem **recomeca onde a deixaste**.
-🏁 **As corridas pagam** (1 000 / 500 / 250 $), e um jogador sem roupa nunca e mostrado aos outros.
-🛠️ **Anfitrioes**: o teu servidor corre agora os teus proprios **scripts JavaScript** (boas-vindas, comandos, dinheiro, linhas no HUD do jogo). Ver docs/scripts.md.
-🙏 Obrigado ao Modmee, KLVS and Z-ROX pelo trabalho aberto. Enviem-nos as vossas logs com **Reportar um problema** quando algo correr mal.
+🍸 **VODKA 0.7.4** (era 0.7.3): **a chuva a cair esta de volta**, e uma **Correcao da chuva** opcional no F10 para os tempos que ficavam secos. **Menos estalidos no som e engasgos** nos processadores de 8 nucleos / 16 threads, carregamento mais regular a conduzir depressa, ecra inteiro com Alt+Enter que se recupera sozinho, e **Vista + Menu** no comando abre o F10.
+✅ **Nada a refazer**: a cache de shaders e mantida.
+🔗 VODKA de skuza: https://github.com/skuza-oss/vodka/releases/tag/v0.7.4
+🙏 Envia-nos os teus logs com **Reportar um problema** se algo correr mal.
 
 **Instalar**
 🔄 Desde a 0.3.29 instala-se sozinho em 5 minutos com o jogo fechado; antes disso, descarrega-o uma vez (em baixo).
-📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-1.0.25.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
+📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-1.0.26.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
 🛡️ Se o Windows Defender disser que o launcher é uma ameaça (Wacatac): é um falso alarme com programas sem assinatura. Segurança do Windows > Histórico de proteção > Permitir; já o reportámos à Microsoft.
