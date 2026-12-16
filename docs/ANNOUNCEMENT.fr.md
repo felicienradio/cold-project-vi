@@ -1,12 +1,13 @@
-## Julia's Launcher 1.1.0 est sorti 🚀
+## Julia's Launcher 1.1.1 est sorti 🚀
 
-✨ **Un nouveau look sur toutes les pages** : une barre avec le logo JL et les onglets Accueil, Serveurs, Amis, Voix françaises, Communauté, Mods et Réglages, une intro du logo au démarrage, un survol plus doux, et chaque page redessinée.
-👥 **Amis** : sur l'Accueil, vois quels amis sont en ligne, trouve un joueur, accepte les demandes, et **REJOINS** le serveur où joue un ami.
-🇫🇷 **Voix françaises** : installe le doublage français de Doublage FR GTA VI (par The king 3 - Congolais RDC) en un clic, avec tes voix d'origine gardées et **Revenir à l'anglais** quand tu veux.
-🎙️ **Chat vocal de proximité en Online** (client 0.34.0) : maintiens **N** pour parler aux joueurs à moins de 30 m. Rien n'est enregistré. C'est nouveau : dis-nous comment ça sonne, ou coupe-le dans Réglages > Commandes.
-🙏 Envoyez-nous vos logs avec **Signaler un problème** en cas de souci.
+⚡ **Un launcher plus fluide et plus propre** : un look en aplat avec un seul rose et sans halos, plus de flou recalculé derrière les barres, les Paramètres et l'Accueil ne redessinent que ce qui change (le survol, les clics et le défilement restent en place), et les anciennes pages cachées ne s'animent plus pour rien.
+🍸 **VODKA 0.7.6** (avant 0.7.4) : beaucoup moins d'arrêts en conduisant vite, fini les gels NVIDIA de 4 à 12 s en jeu, DLSS RR sur les cartes de 8 Go, des réglages HDR dans F10. Ton cache de shaders est gardé.
+
+🌐 **Où en est l'Online** : un monde partagé (même trafic, mêmes piétons et même police entre joueurs proches), les vrais vêtements, n'importe quel adulte du jeu comme apparence, les voitures, le téléphone, la boutique, les courses qui paient, le chat vocal de proximité, et ton propre serveur (Windows ou Linux).
+⌨️ **Les touches de l'Online** : **F1** boutique · **F2** menu admin · **F3** joueurs · **F4** téléphone · **T** chat · maintiens **N** pour parler (30 m) · **Échap** > Settings PC pour le menu du moteur (F10).
+🧪 **Tout le monde, testez l'Online !** Rejoignez un serveur, jouez ensemble, hébergez votre zone, roulez, parlez avec N. Chaque plantage ou truc bizarre : **Signaler un problème** dans le launcher. Plus vous êtes nombreux à tester, plus vite on le termine.
 
 **Installer**
 🔄 Depuis la 0.3.29, il s'installe tout seul en 5 minutes quand le jeu est fermé ; avant, télécharge-le une fois (ci-dessous).
-📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.1.0.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
+📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.1.1.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
 🛡️ Si Windows Defender dit que le launcher est une menace (Wacatac) : c'est une fausse alerte sur les programmes non signés. Sécurité Windows > Historique de protection > Autoriser ; nous l'avons signalé à Microsoft.
