@@ -1,11 +1,10 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🎮 **The Julia panel in the game** (Online client 0.35.0): shop, admin menu and players in one full-screen panel with tabs: **F3** Online · **F1** Shop · **F2** Admin · **F4** Phone. F1-F4 switch tabs, **Esc** closes. One **Julia** line in the pause menu.
-🎨 **The launcher in the same look**: tabs along the top, big titles, Settings like the game's panel.
-🏠 **Homestead is now part of the Online**: homes, garages and building (by seven). Install it yourself from its page (Mods tab, or the launcher offers it when you press Online): Online won't start without it.
+🧍 **Choosing your character** (Online client 0.35.1): Jason no longer stands beside the character you look at.
+👕 **An outfit for your character**: new **Outfit** line on the character screen and when creating one. Pick the body (Jason, Lucia, another game character or someone of the city), then go through its outfits with ‹ ›, seen live. Worn when you enter the city and seen by everyone.
 
 🌐 **Where Online stands**: one shared world (same traffic, pedestrians and police near each other), real clothes, any adult of the game as your look, cars, phone, shop, races that pay, proximity voice chat, your own server (Windows or Linux), and now Homestead's homes.
-🛠️ **What's left**: a real test session with many players at once, a proper character choice (your own character, made in the game's creator), and sharing what you build with Homestead with the other players.
+🛠️ **What's left**: a real test session with many players at once, more ways to make your character your own, and sharing what you build with Homestead with the other players.
 🧪 **Everyone, please test Online!** Join a server, play together, host your area, try the new panel, talk with **N**. Every crash or odd thing: **Report a problem** in the launcher. We'll soon set a time for a big group session: be there!
 
 **Install**
