@@ -1,3 +1,5 @@
+Julia's Launcher 1.4.3: the Online starts again without Homestead. Homestead is recommended, not required: the launcher offers to install it once, and if its setup cannot finish by itself, the Online starts anyway.
+
 Julia's Launcher 1.4.2: tighter aim on VODKA while holding Z (Classic PC aim key), in Story mode and Online: a smaller reticle and less weapon spread, back to normal when aiming stops (edupode). Homestead installed by the launcher: it downloads it from seven's own page and installs it into your engine. In Online, only real admins and moderators have the admin menu now, and a VIP role can be given from the panel.
 
 Julia's Launcher 1.4.1: improved F8 and camera-relative noclip, an NPC selector for nearby pedestrians, Mandy and Lucia, and Flying Cars and more Story mods. The save editor can search mission history and select individual challenges and cheats. Optional VISF runs alongside F8 on VODKA and LarpCity, with menu navigation restored and dedicated keys to change steps and sets.
