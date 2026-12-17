@@ -1,3 +1,5 @@
+Julia's Launcher 1.4.3: o Online volta a abrir sem o Homestead. O Homestead é recomendado, não obrigatório: o launcher propõe instalá-lo uma vez e, se o instalador não conseguir terminar sozinho, o Online abre na mesma.
+
 Julia's Launcher 1.4.2: mira mais precisa no VODKA ao segurar Z (tecla de mirar do Classic PC), no modo História e no Online: retícula mais pequena e menos dispersão da arma, de volta ao normal quando deixas de mirar (edupode). O Homestead instalado pelo launcher: descarrega-o da página do próprio seven e instala-o no teu motor. No Online, só os verdadeiros admins e moderadores têm o menu admin, e um papel VIP pode ser dado no painel.
 
 Julia's Launcher 1.4.1: melhorias no F8 e no noclip orientado pela câmara, um seletor de NPCs com pedestres, Mandy e Lucia, Flying Cars e mais mods de História. O editor de saves pesquisa o histórico de missões e permite selecionar desafios e cheats individualmente. O VISF opcional arranca com o F8 em VODKA e LarpCity, com a navegação nos menus restaurada e atalhos para mudar de etapa e de conjunto.
