@@ -1,7 +1,9 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🍸 **VODKA 0.7.7** (was 0.7.6): 6-13% more FPS, far fewer stutters when driving fast (none over 100 ms at 180 km/h), about 900 MB less video memory and no more overflow on 8 GB cards. Its shaders are rebuilt once at the first start.
-🧪 **larp-more-better 0.6.3 to try** (Settings > Engine): another larp fork for NVIDIA and AMD, with black sky bars fixed on RTX 20/30/40 and less video memory. New in the launcher: tell us how it runs with **Report a problem**.
+🎨 **A new launcher, dark and simple**: every page redrawn, one pink for what matters, no neon. New **JL logo** (also the app icon) and five tabs: Play, Online, Mods, Community, Settings.
+👥 **Easier to find**: friends beside the servers in Online, French voices in Mods, Settings in five clear groups (new **Game and saves**).
+🎮 **Same look in the game** (Online client 0.34.1): F7 menu, F10 shop, F4 phone, arrival and players, with the JL logo.
+🧩 **Homestead** in Mods, and hand-added mods set aside during Online games.
 
 🌐 **Where Online stands**: one shared world (same traffic, pedestrians and police near each other), real clothes, any adult of the game as your look, cars, phone, shop, races that pay, proximity voice chat, and your own server (Windows or Linux).
 ⌨️ **Online keys**: **F1** shop · **F2** admin menu · **F3** players · **F4** phone · **T** chat · hold **N** to talk (30 m) · **Esc** > Settings PC for the engine menu (F10).
