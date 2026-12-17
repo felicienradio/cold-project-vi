@@ -1,9 +1,7 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🎮 **Settings that fit your card**: after each game on VODKA or Whiskey, the launcher checks the video memory the game wanted against what Windows left it. Too much? With automatic settings, your next game starts at 1080p (or with lighter textures if you are at 1080p already).
-✨ **NVIDIA Smooth Motion on VODKA**: on RTX 40/50 cards, the driver's frame generation now switches on by itself with VODKA and Whiskey. Tell us how it runs; Settings > Graphics to change it.
-💾 **Virtual memory**: a fixed-size page file is now flagged before PLAY, and one click lets Windows manage it.
-🔫 **Online**: weapon sets and vehicles given several at once are no longer lost (server, already live).
+🍸 **VODKA 0.7.7** (was 0.7.6): 6-13% more FPS, far fewer stutters when driving fast (none over 100 ms at 180 km/h), about 900 MB less video memory and no more overflow on 8 GB cards. Its shaders are rebuilt once at the first start.
+🧪 **larp-more-better 0.6.3 to try** (Settings > Engine): another larp fork for NVIDIA and AMD, with black sky bars fixed on RTX 20/30/40 and less video memory. New in the launcher: tell us how it runs with **Report a problem**.
 
 🌐 **Where Online stands**: one shared world (same traffic, pedestrians and police near each other), real clothes, any adult of the game as your look, cars, phone, shop, races that pay, proximity voice chat, and your own server (Windows or Linux).
 ⌨️ **Online keys**: **F1** shop · **F2** admin menu · **F3** players · **F4** phone · **T** chat · hold **N** to talk (30 m) · **Esc** > Settings PC for the engine menu (F10).
