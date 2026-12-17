@@ -1,7 +1,11 @@
-## Julia's Launcher 1.3.1 saiu 🚀
+## Julia's Launcher 1.4.0 saiu 🚀
 
-🧍 **A escolha da personagem** (cliente Online 0.35.1): o Jason ja nao fica ao lado da personagem que estas a ver.
-👕 **Uma roupa para a tua personagem**: nova linha **Roupa** no ecra da personagem e ao criar uma. Escolhe o corpo (Jason, Lucia, outra personagem do jogo ou alguem da cidade), depois percorre as roupas com ‹ ›, vistas ao vivo. Vestida ao entrar na cidade e vista por todos.
+🌍 **Um mundo privado alojado por nos**: Online > Alojar > **Alojado pela Julia**. Cria o teu proprio servidor sem o correr no teu PC: acorda quando alguem entra com o codigo **JUL-…** e adormece alguns minutos depois de sair o ultimo jogador. O que la fizeste fica guardado. Um mundo por conta.
+🔑 **Entrar por codigo ou endereco**: um so campo na pagina Servidores aceita um codigo **JUL-…** ou um **IP:porta**. Os servidores privados ficam fora da lista.
+🖥️ **Alojar a partir do launcher**: nome, lugares, PvP, privado ou publico, papeis, e lancar num clique.
+🚔 **A profissao de policia VCPD** (inspirada no VCPDFR de TheLinuxChoiceee, GPL-3.0): entra de servico numa esquadra com **/police service**, recebe chamadas da central (jogadores procurados, cenas com um suspeito), algema um jogador procurado a pe ficando perto dele, multa, pede reforcos, fala na **/radio**. Qualquer um pode ligar **/911**. Um jogador preso perde as estrelas e vai para a esquadra.
+⏳ **Um ecra de carregamento** ao entrar, e o chat e a linha de estado no estilo Julia (cliente Online 0.36.0).
+🌐 **O site vi.felicien.xyz** tem agora o estilo do launcher, com o logo JL.
 
 🌐 **Onde esta o Online**: um mundo partilhado (o mesmo transito, peoes e policia entre jogadores proximos), as roupas reais, qualquer adulto do jogo como aspeto, carros, telemovel, loja, corridas que pagam, chat de voz de proximidade, o teu proprio servidor (Windows ou Linux), e agora as casas do Homestead.
 🛠️ **O que falta**: uma verdadeira sessao de teste com muitos jogadores ao mesmo tempo, ainda mais formas de fazer a tua propria personagem, e partilhar o que constrois com o Homestead com os outros jogadores.
@@ -9,5 +13,5 @@
 
 **Instalar**
 🔄 Desde a 0.3.29 instala-se sozinho em 5 minutos com o jogo fechado; antes disso, descarrega-o uma vez (em baixo).
-📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-1.3.1.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
+📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-1.4.0.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
 🛡️ Se o Windows Defender disser que o launcher é uma ameaça (Wacatac): é um falso alarme com programas sem assinatura. Segurança do Windows > Histórico de proteção > Permitir; já o reportámos à Microsoft.

@@ -1,7 +1,11 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🧍 **Choosing your character** (Online client 0.35.1): Jason no longer stands beside the character you look at.
-👕 **An outfit for your character**: new **Outfit** line on the character screen and when creating one. Pick the body (Jason, Lucia, another game character or someone of the city), then go through its outfits with ‹ ›, seen live. Worn when you enter the city and seen by everyone.
+🌍 **A private world hosted by us**: Online > Host > **Hosted by Julia**. Make your own server without running it on your PC: it wakes up when someone joins with its **JUL-…** code and sleeps a few minutes after the last player leaves. What you did there is kept. One world per account.
+🔑 **Join by code or address**: one field on the Servers page takes a **JUL-…** code or an **IP:port**. Private servers stay out of the list.
+🖥️ **Host from the launcher**: name, places, PvP, private or public, roles, then start in one click.
+🚔 **The VCPD police job** (inspired by VCPDFR by TheLinuxChoiceee, GPL-3.0): go on duty at a station with **/police service**, take dispatch calls (wanted players, scenes with a suspect waiting), cuff a wanted player on foot by staying close, fine, call backup, talk on **/radio**. Anyone can call **/911**. Arrested players lose their stars and go to the station.
+⏳ **A loading screen** while you join, and the chat and status lines in the Julia look (Online client 0.36.0).
+🌐 **The site vi.felicien.xyz** now looks like the launcher, with the JL logo.
 
 🌐 **Where Online stands**: one shared world (same traffic, pedestrians and police near each other), real clothes, any adult of the game as your look, cars, phone, shop, races that pay, proximity voice chat, your own server (Windows or Linux), and now Homestead's homes.
 🛠️ **What's left**: a real test session with many players at once, more ways to make your character your own, and sharing what you build with Homestead with the other players.
