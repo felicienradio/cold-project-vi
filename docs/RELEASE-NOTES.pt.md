@@ -1,3 +1,5 @@
+Julia's Launcher 1.4.4: a mira Z no VODKA agora reduz sempre a retícula e a dispersão da arma enquanto mantida, no modo História e no Online (edupode). Kerosene, um trainer separado de História para VODKA, aparece em Mods > PortWatch com a página oficial de releases do autor (F4; o trainer do launcher continua no F8). A página Início já não fica vazia quando a primeira atualização falha.
+
 Julia's Launcher 1.4.3: o Online volta a abrir sem o Homestead. O Homestead é recomendado, não obrigatório: o launcher propõe instalá-lo uma vez e, se o instalador não conseguir terminar sozinho, o Online abre na mesma.
 
 Julia's Launcher 1.4.2: mira mais precisa no VODKA ao segurar Z (tecla de mirar do Classic PC), no modo História e no Online: retícula mais pequena e menos dispersão da arma, de volta ao normal quando deixas de mirar (edupode). O Homestead instalado pelo launcher: descarrega-o da página do próprio seven e instala-o no teu motor. No Online, só os verdadeiros admins e moderadores têm o menu admin, e um papel VIP pode ser dado no painel.

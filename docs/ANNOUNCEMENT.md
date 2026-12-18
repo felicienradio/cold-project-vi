@@ -1,6 +1,8 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔧 **The Online starts again without Homestead.** Homestead is now **recommended, not required**: the launcher offers to install it once, and if its setup can't finish by itself, the Online starts anyway. Sorry to everyone who was stuck!
+🎯 **VODKA aim fixed (edupode):** holding **Z** now reliably tightens the reticle and weapon spread, in Story mode **and Online**.
+🧰 **Kerosene** by ACDevkit, another Story mode trainer for VODKA, is listed in **Mods > PortWatch** with its author's release page (F4; the launcher's trainer stays on F8).
+🏠 The **Home page** no longer stays empty when its first update is missed.
 
 **Install**
 🔄 It installs itself within 5 minutes while the game is closed.

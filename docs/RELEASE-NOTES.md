@@ -1,3 +1,5 @@
+Julia's Launcher 1.4.4: VODKA's Z aim now reliably tightens the reticle and weapon spread while held, in Story mode and Online (edupode). Kerosene, a separate Story mode trainer for VODKA, is listed with the author's release page in Mods > PortWatch (F4; the launcher's trainer remains on F8). The Home page no longer stays empty when its first update is missed.
+
 Julia's Launcher 1.4.3: the Online starts again without Homestead. Homestead is recommended, not required: the launcher offers to install it once, and if its setup cannot finish by itself, the Online starts anyway.
 
 Julia's Launcher 1.4.2: tighter aim on VODKA while holding Z (Classic PC aim key), in Story mode and Online: a smaller reticle and less weapon spread, back to normal when aiming stops (edupode). Homestead installed by the launcher: it downloads it from seven's own page and installs it into your engine. In Online, only real admins and moderators have the admin menu now, and a VIP role can be given from the panel.
