@@ -1,4 +1,4 @@
-Julia's Launcher 1.4.5: correções de imagem. A barra do topo já não se desfaz na página Online, e o cartaz do Início mostra um título curto com a frase de estado por baixo, por isso o texto já não fica cortado em cima.
+Julia's Launcher 1.4.5: Homestead corrigido: o launcher reconhece agora o Homestead atual (homestead.dll), por isso a instalação já não dá falha, e o Homestead fica ativo nos jogos Online em vez de ser posto de lado. Correções de imagem: a barra do topo já não se desfaz na página Online, e o cartaz do Início mostra um título curto com a frase de estado por baixo, por isso o texto já não fica cortado em cima.
 
 Julia's Launcher 1.4.4: a mira Z no VODKA agora reduz sempre a retícula e a dispersão da arma enquanto mantida, no modo História e no Online (edupode). Kerosene, um trainer separado de História para VODKA, aparece em Mods > PortWatch com a página oficial de releases do autor (F4; o trainer do launcher continua no F8). A página Início já não fica vazia quando a primeira atualização falha.
 

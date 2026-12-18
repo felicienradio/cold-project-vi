@@ -1,5 +1,6 @@
 ## Julia's Launcher v1.4.5 est sortie 🚀
 
+🏡 **Homestead corrigé :** le launcher reconnaît maintenant la version actuelle de Homestead, donc son installation n'affiche plus d'échec, et Homestead **reste actif dans les parties Online** au lieu d'être mis de côté. Désolé à ceux qui ont vu cette erreur !
 🧹 **Affichage corrigé :** la barre du haut ne se casse plus sur la page **Online**, et le titre de l'**accueil** n'est plus coupé en haut (un titre court maintenant, avec la phrase d'état en dessous).
 
 **Installer**

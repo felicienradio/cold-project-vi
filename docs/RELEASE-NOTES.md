@@ -1,4 +1,4 @@
-Julia's Launcher 1.4.5: display fixes. The top bar no longer breaks apart on the Online page, and the Home poster shows a short title with the status sentence under it, so the text is no longer cut off at the top.
+Julia's Launcher 1.4.5: Homestead fixed: the launcher now recognises the current Homestead (homestead.dll), so its install no longer reports a failure, and Homestead stays in for Online games instead of being set aside. Display fixes: the top bar no longer breaks apart on the Online page, and the Home poster shows a short title with the status sentence under it, so the text is no longer cut off at the top.
 
 Julia's Launcher 1.4.4: VODKA's Z aim now reliably tightens the reticle and weapon spread while held, in Story mode and Online (edupode). Kerosene, a separate Story mode trainer for VODKA, is listed with the author's release page in Mods > PortWatch (F4; the launcher's trainer remains on F8). The Home page no longer stays empty when its first update is missed.
 
