@@ -1,9 +1,13 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🧍 **Character creator in the Online** (brand new, still being tested): identity, then **body, skin, hair, face, clothes and accessories**, about 7,700 of the game's own pieces, tried on your character **live**. It is kept with each character. If the game closes while you use it, start it again and tell us with **Report a problem**.
-🌍 **Online:** the game follows your language, the whole map is shown, weapon sets arrive more reliably.
-🙏 Creator credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene.
-⚙️ **Three engines, the ones you actually play:** **VODKA** (NVIDIA RTX, the fastest: 30 FPS median in your games), **LarpCity NVIDIA** and **LarpCity AMD** (the best on Radeon). Whiskey, MiniXS, larp-more-better and LarpCity 1.4 (test) are gone; if you had picked one, the launcher goes back to your card's engine.
+👉 **Esc now opens OUR menu in the Online**: players, jobs, calendar, settings and GTA's map. Every Online menu works with the mouse.
+💼 **Jobs:** taxi, paramedic, tow truck, courier, trucker, bus, garbage and police, with missions, a monthly salary and a calendar.
+🧍 **Your character:** nationality picked from the list of all countries.
+🔔 **Notifications** in clean cards, and role icons in the chat.
+👊 **Punches** should count faster, against players and passers-by.
+🎬 **Story missions** are stopped in the Online. You can turn this off in Settings > Online.
+🧪 All of this is brand new and still being tested: if something goes wrong, use **Report a problem**.
+🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer (edupode).
 
 **Install**
 🔄 It installs itself within 5 minutes while the game is closed.
