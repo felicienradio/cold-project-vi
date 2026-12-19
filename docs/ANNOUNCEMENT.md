@@ -1,10 +1,10 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🔫 **Weapons:** other players' weapons should be in their hands as soon as they take them out, and you should see them aim, shoot, reload and crouch.
-🚗 **The same cars for everyone:** colours, parts, dents, doors, windows, tyres, headlights and sirens.
-💥 **Explosions** are seen by everyone around, **movement** adapts to each player's connection, and **the street** should no longer be empty when you move away from a friend.
+🏷️ **Names over heads:** the name, role and job of nearby players (can be switched off in Settings).
+🎬 **Cinema mode:** Esc > Cinema, a free camera with moves between shots.
+🏙️ **A living city:** clearer jobs menu, 4 new jobs, a bag, your own cars, fuel, prison, gangs, stores to buy and bank robberies. Everything is in the Esc menu; the spots appear as our admins place them.
 🧪 New and still being tested: if something goes wrong, use **Report a problem**.
-🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP, VCPDFR, AmericasM (Vonsek); 100% save by Аlex 981.
+🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP, VCPDFR, AmericasM (Vonsek), ViceCam, GTA6Lens, Qbox, QBCore, ox_inventory, ps-mdt, jg-advancedgarages; 100% save by Аlex 981.
 
 **Install**
 🔄 It installs itself within 5 minutes while the game is closed.
