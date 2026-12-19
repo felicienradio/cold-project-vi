@@ -1,14 +1,14 @@
-## Julia's Launcher v1.4.9 já saiu 🚀
+## Julia's Launcher v1.5.0 já saiu 🚀
 
-👉 **Jogar juntos no mesmo sítio** já deve funcionar: acabam os carros que aparecem e desaparecem, os dois carros num só, e há um único carro quando viajam juntos.
-🚶 **Os outros jogadores** devem andar em vez de flutuar, e levar com os teus tiros.
-⏳ **Novo ecrã de carregamento** com imagens e o progresso dos pipelines. O passo "carrega em Espaço" faz-se sozinho.
-🧍 **Criador de personagens:** o teu nome e foto do Discord, uma câmara mais estável, e o Jason já não fica por cima da tua personagem. A maquilhagem é só para mulheres, porque aparecia mal nos homens.
-🏠 **Casas** no menu Esc, com o mod Homestead (a página está em inglês), pagas com o teu dinheiro do servidor.
-⌨️ **Menus:** o teclado e o rato já não mexem no jogo com um menu aberto, e o contador de FPS é mais pequeno.
-🧪 É novo e ainda em teste: se algo correr mal, usa **Reportar um problema**.
-🙏 Créditos: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer.
+👉 **A mesma cidade para todos:** o trânsito, as pessoas e a polícia são partilhados à volta dos jogadores, e um carro que deixas fica lá: os outros veem-no e podem entrar.
+🧍 **Chegada:** estás sozinho enquanto escolhes a personagem, e a ida para a cidade deve ser mais rápida.
+💼 **As profissões são equipas:** cargos, um patrão que recruta, caixa, farda, veículo de serviço e rádio de voz.
+🖱️ **Tudo no menu Esc**, sem comandos para escrever: tablet da polícia, página do patrão, e Serviços para chamar outro jogador como táxi, paramédico, mecânico ou estafeta.
+💵 **O teu dinheiro** aparece no HUD do jogo, e Casas abre logo o Homestead.
+🎵 **Ecrã de carregamento** desde o início, com música. As notificações já não aparecem duas vezes.
+🧪 É uma grande atualização e ainda em teste: se algo correr mal, usa **Reportar um problema**.
+🙏 Créditos: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP.
 
 **Instalar**
 🔄 Instala-se sozinho em 5 minutos com o jogo fechado.
-📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-1.4.9.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
+📥 Novo ou com um launcher antigo: descarrega o **VI-Setup-1.5.0.exe** em https://github.com/felicienradio/cold-project-vi/releases/latest e abre-o.
