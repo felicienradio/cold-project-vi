@@ -1,8 +1,9 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🚓 **Police and traffic:** the police should reach everyone's screen much sooner, cars move more smoothly, and parked cars are the same for players together.
-📱 **Police tablet:** on duty, press **F4**. Calls, players, wanted, notices, radio and backup, all with the mouse.
-🏁 **No more story in the Online:** it now starts from a 100% save, for existing characters too. Your money, job and look are kept.
+🕺 **Crowds:** in a club or on a terrace, players together should see about the same number of people, dancing, smoking or sitting like on the other screen.
+💵 **Your money:** always on the screen in the city, with the full amount.
+🎵 **Loading music:** the server's music plays, and the game's own is silent meanwhile.
+⚡ **Lighter:** much less work for the game around crowds.
 🧪 New and still being tested: if something goes wrong, use **Report a problem**.
 🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP, VCPDFR; 100% save by Аlex 981.
 
