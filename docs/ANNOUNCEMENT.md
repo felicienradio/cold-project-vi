@@ -1,9 +1,6 @@
 ## Julia's Launcher {tag} is out 🚀
 
-🕺 **Crowds:** in a club or on a terrace, players together should see about the same number of people, dancing, smoking or sitting like on the other screen.
-💵 **Your money:** always on the screen in the city, with the full amount.
-🎵 **Loading music:** the server's music plays, and the game's own is silent meanwhile.
-⚡ **Lighter:** much less work for the game around crowds.
+🔊 **The game's sound is back:** with 1.5.2, closing the game during the Online's loading screen could leave it silent, story mode included. Update, start the game once, and the sound comes back.
 🧪 New and still being tested: if something goes wrong, use **Report a problem**.
 🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP, VCPDFR; 100% save by Аlex 981.
 
