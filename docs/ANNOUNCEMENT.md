@@ -1,13 +1,10 @@
 ## Julia's Launcher {tag} is out 🚀
 
-👉 **The same city for everyone:** traffic, people and police are shared around players, and a car you leave stays there for the others to see and get in.
-🧍 **Arrival:** you are alone while you choose your character, and reaching the city should be quicker.
-💼 **Jobs are teams:** ranks, a boss who recruits, a till, uniform, service vehicle and voice radio.
-🖱️ **Everything in the Esc menu**, no commands to type: police tablet, boss page, and Services to call another player as your taxi, paramedic, mechanic or courier.
-💵 **Your money** shows on the game's HUD, and Homes opens Homestead directly.
-🎵 **Loading screen** from the start, with music. Notifications no longer show twice.
-🧪 This is a big update and still being tested: if something goes wrong, use **Report a problem**.
-🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP.
+🚓 **Police and traffic:** the police should reach everyone's screen much sooner, cars move more smoothly, and parked cars are the same for players together.
+📱 **Police tablet:** on duty, press **F4**. Calls, players, wanted, notices, radio and backup, all with the mouse.
+🏁 **No more story in the Online:** it now starts from a 100% save, for existing characters too. Your money, job and look are kept.
+🧪 New and still being tested: if something goes wrong, use **Report a problem**.
+🙏 Credits: KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP, VCPDFR; 100% save by Аlex 981.
 
 **Install**
 🔄 It installs itself within 5 minutes while the game is closed.

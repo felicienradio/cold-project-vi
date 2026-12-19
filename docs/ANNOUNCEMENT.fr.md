@@ -1,14 +1,11 @@
-## Julia's Launcher v1.5.0 est sortie 🚀
+## Julia's Launcher v1.5.1 est sortie 🚀
 
-👉 **La même ville pour tous :** circulation, passants et police sont partagés autour des joueurs, et une voiture que tu laisses reste là : les autres la voient et peuvent y monter.
-🧍 **Arrivée :** tu es seul pendant le choix du personnage, et l'arrivée en ville devrait être plus rapide.
-💼 **Les métiers sont des équipes :** grades, patron qui recrute, caisse, tenue, véhicule de service et radio vocale.
-🖱️ **Tout dans le menu Échap**, aucune commande à taper : tablette de police, page du patron, et Services pour appeler un autre joueur comme taxi, médecin, dépanneur ou livreur.
-💵 **Ton argent** s'affiche sur le HUD du jeu, et Maisons ouvre directement Homestead.
-🎵 **Écran de chargement** dès le début, avec de la musique. Les notifications ne sont plus en double.
-🧪 C'est une grosse mise à jour, encore en test : si quelque chose ne va pas, utilise **Signaler un problème**.
-🙏 Crédits : KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP.
+🚓 **Police et circulation :** la police devrait arriver bien plus vite à l'écran de tout le monde, les voitures bougent plus souplement, et les voitures garées sont les mêmes pour ceux qui jouent ensemble.
+📱 **Tablette de police :** en service, appuie sur **F4**. Appels, joueurs, recherchés, avis, radio et renforts, tout à la souris.
+🏁 **Plus d'histoire dans l'Online :** il part maintenant d'une sauvegarde à 100 %, aussi pour les personnages existants. Ton argent, ton métier et ton apparence sont gardés.
+🧪 Nouveau et encore en test : si quelque chose ne va pas, utilise **Signaler un problème**.
+🙏 Crédits : KLVS and Z-ROX, Modmee Character Editor, SixNG, VISE, Kerosene, Xbox Game Trainer, ViceLink, ReVIved-MP, VCPDFR ; sauvegarde à 100 % d'Аlex 981.
 
 **Installer**
 🔄 Il s'installe tout seul en 5 minutes quand le jeu est fermé.
-📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.5.0.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
+📥 Nouveau ou ancien launcher : télécharge **VI-Setup-1.5.1.exe** sur https://github.com/felicienradio/cold-project-vi/releases/latest et lance-le.
